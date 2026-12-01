@@ -1,0 +1,9 @@
+.env
+node_modules
+.cache
+.local
+package-lock.json
+attached_assets
+
+# WhatsApp sessions — one folder per paired device; never commit these
+routes/session/
