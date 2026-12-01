@@ -1,0 +1,20 @@
+# ALICIAH AI — Pairing
+
+> ALICIAH AI pairing site. Generate a WhatsApp session for the ALICIAH AI bot by XSPACE TECH KE.
+
+## Pages
+- [Home](https://pairing.xcasper.space/): Pair ALICIAH AI with WhatsApp
+- [Pair Code](https://pairing.xcasper.space/pair): Get a pairing code
+- [QR Code](https://pairing.xcasper.space/qr): Scan a QR code
+- [Terms](https://pairing.xcasper.space/terms)
+- [Disclaimer](https://pairing.xcasper.space/disclaimer)
+- [Acknowledgement](https://pairing.xcasper.space/acknowledgement)
+- [License](https://pairing.xcasper.space/license)
+- [Privacy](https://pairing.xcasper.space/privacy)
+
+## About
+ALICIAH AI is a WhatsApp bot by XSPACE TECH KE. This site generates the session ID that connects the bot to a WhatsApp account, by pairing code or QR code. The session is sent to the user's own WhatsApp.
+
+## Source
+- [Pairing source code](https://github.com/xspace-tech/pairing)
+- [ALICIAH AI](https://github.com/xspace-tech/ALICIAH)

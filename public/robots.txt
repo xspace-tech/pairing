@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /code
+Disallow: /qr
+Disallow: /status
+Disallow: /qr-image
+
+Sitemap: https://pairing.xcasper.space/sitemap.xml
